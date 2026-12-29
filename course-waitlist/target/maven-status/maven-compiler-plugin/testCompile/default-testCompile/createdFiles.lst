@@ -1,0 +1,6 @@
+com\example\registration\EnrollmentServiceTest.class
+com\example\registration\InMemoryLearnerRepositoryTest.class
+com\example\registration\PrerequisiteEligibilityRuleTest.class
+com\example\registration\ServiceFixture.class
+com\example\registration\EnrollmentConcurrencyTest.class
+com\example\registration\RosterTest.class
