@@ -1,0 +1,14 @@
+com\example\registration\domain\Roster.class
+com\example\registration\service\PrerequisiteEligibilityRule.class
+com\example\registration\domain\Learner.class
+com\example\registration\service\EnrollmentResult.class
+com\example\registration\repository\InMemoryLearnerRepository.class
+com\example\registration\service\EnrollmentStatus.class
+com\example\registration\domain\RosterSnapshot.class
+com\example\registration\service\DropStatus.class
+com\example\registration\domain\CourseOffering.class
+com\example\registration\cli\WaitlistCli.class
+com\example\registration\repository\LearnerRepository.class
+com\example\registration\service\EligibilityRule.class
+com\example\registration\service\EnrollmentService.class
+com\example\registration\service\DropResult.class
